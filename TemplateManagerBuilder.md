@@ -1,6 +1,6 @@
-### TemplateManagerBuilder will build the TemplateManager with the configuration either custom or default.
+#### TemplateManagerBuilder will build the TemplateManager with the configuration either custom or default.
 
-#### functions
+#### Functions
 
 ```java
 
